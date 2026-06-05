@@ -1,0 +1,44 @@
+[
+  {
+    "matricule": 1001,
+    "etablissement": "eidia",
+    "window_start": 1748761200,
+    "window_end": 1748761320,
+    "count": 1
+  },
+  {
+    "matricule": 1002,
+    "etablissement": "eps",
+    "window_start": 1748761200,
+    "window_end": 1748761320,
+    "count": 1
+  },
+  {
+    "matricule": 1003,
+    "etablissement": "ebs",
+    "window_start": 1748761200,
+    "window_end": 1748761320,
+    "count": 1
+  },
+  {
+    "matricule": 1004,
+    "etablissement": "eidia",
+    "window_start": 1748761440,
+    "window_end": 1748761560,
+    "count": 1
+  },
+  {
+    "matricule": 1006,
+    "etablissement": "ebs",
+    "window_start": 1748760000,
+    "window_end": 1748760120,
+    "count": 1
+  },
+  {
+    "matricule": 1005,
+    "etablissement": "eps",
+    "window_start": 1748761800,
+    "window_end": 1748761920,
+    "count": 1
+  }
+]

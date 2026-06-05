@@ -1,0 +1,506 @@
+[
+  {
+    "msg_id": "346d4bd6-da09-403d-a9e8-c33d34945c55",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-31",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578918.4912791,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "91eb257e-0599-4fd6-b21e-fa81eb6d8ce0",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-12",
+      "metric": "humidity",
+      "value": -999.0
+    },
+    "created_at": 1775578918.533936,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "063ef531-4934-40f1-94b8-9a3df50a52ca",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-23",
+      "metric": "humidity",
+      "value": -999.0
+    },
+    "created_at": 1775578918.5386052,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "1534be6c-2109-4cda-abd5-5a0e26d95197",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-23",
+      "metric": "humidity",
+      "value": -999.0
+    },
+    "created_at": 1775578918.55984,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "61cf6d13-5881-4654-8202-a3ecda41e6ff",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-13",
+      "metric": "humidity",
+      "value": -999.0
+    },
+    "created_at": 1775578918.5722165,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "4836139d-4e11-4c72-bd00-0134a0c5cabf",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-22",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578918.6820414,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "ba3952f4-099d-4615-9878-4c6c5220a97f",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-13",
+      "metric": "luminosity",
+      "value": -999.0
+    },
+    "created_at": 1775578918.7422135,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "91c6e3c6-1b08-4758-90c3-935fa24a5bfa",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-12",
+      "metric": "humidity",
+      "value": -999.0
+    },
+    "created_at": 1775578918.7691057,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "eccf0462-0d58-401c-a602-5c930ac55d1d",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-21",
+      "metric": "luminosity",
+      "value": -999.0
+    },
+    "created_at": 1775578918.7716665,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "4b2f624f-a636-4761-b7cb-5f7d433b44db",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-33",
+      "metric": "luminosity",
+      "value": -999.0
+    },
+    "created_at": 1775578918.7770753,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "503e5515-66c3-481a-91b5-1a59f3880420",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-22",
+      "metric": "humidity",
+      "value": -999.0
+    },
+    "created_at": 1775578918.7987564,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "7c636115-bf90-4b9a-864d-c9d2f318acce",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-11",
+      "metric": "luminosity",
+      "value": -999.0
+    },
+    "created_at": 1775578919.36624,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "75572c15-6e7b-4e1a-8e64-b7f907d7d4d2",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-33",
+      "metric": "luminosity",
+      "value": -999.0
+    },
+    "created_at": 1775578919.386175,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "c5f5d287-7d48-4ec7-8d4a-7d8548986c83",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-32",
+      "metric": "luminosity",
+      "value": -999.0
+    },
+    "created_at": 1775578919.4144723,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "266139e1-5418-4139-9a06-4d278733f6a2",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-23",
+      "metric": "luminosity",
+      "value": -999.0
+    },
+    "created_at": 1775578919.41873,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "4d0f7ea6-11f7-4e5e-90f5-64065bcbc89b",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-13",
+      "metric": "luminosity",
+      "value": -999.0
+    },
+    "created_at": 1775578919.5382614,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "07f8d29e-f55b-48da-ad80-42f81887a8ad",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-11",
+      "metric": "humidity",
+      "value": -999.0
+    },
+    "created_at": 1775578919.6002264,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "9a418a83-e0c5-4334-9c64-d7aa3ebd84a4",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-13",
+      "metric": "humidity",
+      "value": -999.0
+    },
+    "created_at": 1775578919.6291416,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "7076da2b-fafc-45d9-b045-a74a2bcafcd2",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-11",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578919.717754,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "6b1cb7f0-e1df-4457-a35a-98850f03cfa0",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-21",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578919.7551913,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "36655b29-f2f6-4a85-9b05-ddffad35e561",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-31",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578920.343012,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "3d7323e8-4b89-496d-8ff6-35166fd95c7d",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-21",
+      "metric": "humidity",
+      "value": -999.0
+    },
+    "created_at": 1775578920.347996,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "c7f928e9-9750-4ae5-80f3-4a38928ad5c7",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-12",
+      "metric": "luminosity",
+      "value": -999.0
+    },
+    "created_at": 1775578920.3827758,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "2b878c3e-31fc-4f85-8dc2-b9e1d44a1821",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-23",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578920.3843334,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "d1f30146-88b5-4408-b033-ef2fb4bab159",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-32",
+      "metric": "luminosity",
+      "value": -999.0
+    },
+    "created_at": 1775578920.3977957,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "02dd96aa-2cd3-4307-adb4-d78c2e86749a",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-22",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578920.4136612,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "3f01c1e2-4ccb-4b8b-9435-9bff225e3d20",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-21",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578920.4817348,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "a74144a9-0ccd-4e68-92cc-7e9e2c703396",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-13",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578921.2725573,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "c98f6f74-1fe3-4bfe-8d42-a05865b0d4cf",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-32",
+      "metric": "humidity",
+      "value": -999.0
+    },
+    "created_at": 1775578921.4142923,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "906d81d0-ccf9-4088-aa3c-03b8ed4f6e0a",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-13",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578921.430662,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "ea2f8fad-2b64-4d93-9cd9-6dd44b43eeee",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-11",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578921.4708555,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "937d15d6-38cc-4bbd-934a-1569e6375a46",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-12",
+      "metric": "luminosity",
+      "value": -999.0
+    },
+    "created_at": 1775578921.57141,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "7009639a-d91a-4801-9255-34a62d9744af",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-11",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578922.1106768,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "00d61773-4ad5-4b70-b985-9666e7c46e0c",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-22",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578922.2004805,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "6c125b90-4d1a-4695-87ca-287ed8075140",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-32",
+      "metric": "humidity",
+      "value": -999.0
+    },
+    "created_at": 1775578922.219861,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "73d2cc0e-b464-44d1-ae77-6600e1b89a4c",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-11",
+      "metric": "luminosity",
+      "value": -999.0
+    },
+    "created_at": 1775578922.2590234,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "0ca4623e-3f83-480c-a256-12fc188b4e49",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-32",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578922.2629702,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "76ff7e9f-c187-48d7-81ef-4dad3e5d3bc8",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-22",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578922.2761948,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "d3945278-6cec-483b-b41b-1370f5fbf67c",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-31",
+      "metric": "humidity",
+      "value": -999.0
+    },
+    "created_at": 1775578922.3097103,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "d3b78ee1-b9a7-4592-b0f5-43f3c0332d1b",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-12",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578922.3607104,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "a7794afc-6f30-4aeb-9c00-9ab219ea9635",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-13",
+      "metric": "humidity",
+      "value": -999.0
+    },
+    "created_at": 1775578922.3879442,
+    "attempts": 3,
+    "max_attempts": 3
+  },
+  {
+    "msg_id": "026540b0-8b6e-452e-8a42-d7b37ec55314",
+    "msg_type": "sensor_reading",
+    "payload": {
+      "sensor_id": "sensor-21",
+      "metric": "temperature",
+      "value": -999.0
+    },
+    "created_at": 1775578922.4411125,
+    "attempts": 3,
+    "max_attempts": 3
+  }
+]

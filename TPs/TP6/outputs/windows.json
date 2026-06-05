@@ -1,0 +1,142 @@
+[
+  {
+    "matricule": "2023001",
+    "window_start": 1748761200,
+    "window_end": 1748761320,
+    "entries": 1,
+    "exits": 0
+  },
+  {
+    "matricule": "2023002",
+    "window_start": 1748761440,
+    "window_end": 1748761560,
+    "entries": 1,
+    "exits": 0
+  },
+  {
+    "matricule": "2023003",
+    "window_start": 1748761800,
+    "window_end": 1748761920,
+    "entries": 1,
+    "exits": 0
+  },
+  {
+    "matricule": "2023001",
+    "window_start": 1748765640,
+    "window_end": 1748765760,
+    "entries": 0,
+    "exits": 1
+  },
+  {
+    "matricule": "2023004",
+    "window_start": 1748761320,
+    "window_end": 1748761440,
+    "entries": 1,
+    "exits": 0
+  },
+  {
+    "matricule": "2023005",
+    "window_start": 1748763000,
+    "window_end": 1748763120,
+    "entries": 1,
+    "exits": 0
+  },
+  {
+    "matricule": "2023003",
+    "window_start": 1748764800,
+    "window_end": 1748764920,
+    "entries": 0,
+    "exits": 1
+  },
+  {
+    "matricule": "2023006",
+    "window_start": 1748763840,
+    "window_end": 1748763960,
+    "entries": 1,
+    "exits": 0
+  },
+  {
+    "matricule": "2023002",
+    "window_start": 1748766000,
+    "window_end": 1748766120,
+    "entries": 0,
+    "exits": 1
+  },
+  {
+    "matricule": "2023007",
+    "window_start": 1748761200,
+    "window_end": 1748761320,
+    "entries": 1,
+    "exits": 0
+  },
+  {
+    "matricule": "2023008",
+    "window_start": 1748762640,
+    "window_end": 1748762760,
+    "entries": 1,
+    "exits": 0
+  },
+  {
+    "matricule": "2023007",
+    "window_start": 1748766600,
+    "window_end": 1748766720,
+    "entries": 0,
+    "exits": 1
+  },
+  {
+    "matricule": "2023009",
+    "window_start": 1748764200,
+    "window_end": 1748764320,
+    "entries": 1,
+    "exits": 0
+  },
+  {
+    "matricule": "2023010",
+    "window_start": 1748765040,
+    "window_end": 1748765160,
+    "entries": 1,
+    "exits": 0
+  },
+  {
+    "matricule": "2023006",
+    "window_start": 1748768400,
+    "window_end": 1748768520,
+    "entries": 0,
+    "exits": 1
+  },
+  {
+    "matricule": "2023002",
+    "window_start": 1748769000,
+    "window_end": 1748769120,
+    "entries": 1,
+    "exits": 0
+  },
+  {
+    "matricule": "2023010",
+    "window_start": 1748770200,
+    "window_end": 1748770320,
+    "entries": 0,
+    "exits": 1
+  },
+  {
+    "matricule": "2023004",
+    "window_start": 1748767200,
+    "window_end": 1748767320,
+    "entries": 0,
+    "exits": 1
+  },
+  {
+    "matricule": "2023001",
+    "window_start": 1748772240,
+    "window_end": 1748772360,
+    "entries": 1,
+    "exits": 0
+  },
+  {
+    "matricule": "2023002",
+    "window_start": 1748773200,
+    "window_end": 1748773320,
+    "entries": 0,
+    "exits": 1
+  }
+]

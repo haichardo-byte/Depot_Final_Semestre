@@ -1,0 +1,24 @@
+{
+  "max_event_time": 1748768575.0,
+  "events_processed": 26,
+  "state": {
+    "sensor_A|1748768520": {
+      "count": 2,
+      "sum_temp": 45.5,
+      "sum_humidity": 130.0,
+      "min_temp": 22.0,
+      "max_temp": 23.5,
+      "avg_temp": 22.75,
+      "avg_humidity": 65.0
+    },
+    "sensor_C|1748768520": {
+      "count": 1,
+      "sum_temp": 25.2,
+      "sum_humidity": 54.5,
+      "min_temp": 25.2,
+      "max_temp": 25.2,
+      "avg_temp": 25.2,
+      "avg_humidity": 54.5
+    }
+  }
+}

@@ -1,0 +1,210 @@
+2026-04-07 17:21:58,491 [Worker-2] INFO [Worker-2] Retry 346d4bd6 (#1)
+2026-04-07 17:21:58,491 [Worker-1] INFO [Worker-1] Retry 346d4bd6 (#2)
+2026-04-07 17:21:58,491 [Worker-2] WARNING [Worker-2] DLQ 346d4bd6
+2026-04-07 17:21:58,533 [Worker-2] INFO [Worker-2] Retry 91eb257e (#1)
+2026-04-07 17:21:58,533 [Worker-1] INFO [Worker-1] Retry 91eb257e (#2)
+2026-04-07 17:21:58,533 [Worker-2] WARNING [Worker-2] DLQ 91eb257e
+2026-04-07 17:21:58,538 [Worker-1] INFO [Worker-1] Retry 063ef531 (#1)
+2026-04-07 17:21:58,538 [Worker-2] INFO [Worker-2] Retry 063ef531 (#2)
+2026-04-07 17:21:58,539 [Worker-1] WARNING [Worker-1] DLQ 063ef531
+2026-04-07 17:21:58,559 [Worker-2] INFO [Worker-2] Retry 1534be6c (#1)
+2026-04-07 17:21:58,559 [Worker-1] INFO [Worker-1] Retry 1534be6c (#2)
+2026-04-07 17:21:58,559 [Worker-2] WARNING [Worker-2] DLQ 1534be6c
+2026-04-07 17:21:58,572 [Worker-2] INFO [Worker-2] Retry 61cf6d13 (#1)
+2026-04-07 17:21:58,572 [Worker-1] INFO [Worker-1] Retry 61cf6d13 (#2)
+2026-04-07 17:21:58,573 [Worker-2] WARNING [Worker-2] DLQ 61cf6d13
+2026-04-07 17:21:58,682 [Worker-1] INFO [Worker-1] Retry 4836139d (#1)
+2026-04-07 17:21:58,682 [Worker-2] INFO [Worker-2] Retry 4836139d (#2)
+2026-04-07 17:21:58,682 [Worker-1] WARNING [Worker-1] DLQ 4836139d
+2026-04-07 17:21:58,742 [Worker-2] INFO [Worker-2] Retry ba3952f4 (#1)
+2026-04-07 17:21:58,742 [Worker-1] INFO [Worker-1] Retry ba3952f4 (#2)
+2026-04-07 17:21:58,742 [Worker-2] WARNING [Worker-2] DLQ ba3952f4
+2026-04-07 17:21:58,769 [Worker-1] INFO [Worker-1] Retry 91c6e3c6 (#1)
+2026-04-07 17:21:58,769 [Worker-2] INFO [Worker-2] Retry 91c6e3c6 (#2)
+2026-04-07 17:21:58,769 [Worker-1] WARNING [Worker-1] DLQ 91c6e3c6
+2026-04-07 17:21:58,771 [Worker-1] INFO [Worker-1] Retry eccf0462 (#1)
+2026-04-07 17:21:58,772 [Worker-2] INFO [Worker-2] Retry eccf0462 (#2)
+2026-04-07 17:21:58,772 [Worker-1] WARNING [Worker-1] DLQ eccf0462
+2026-04-07 17:21:58,777 [Worker-2] INFO [Worker-2] Retry 4b2f624f (#1)
+2026-04-07 17:21:58,777 [Worker-1] INFO [Worker-1] Retry 4b2f624f (#2)
+2026-04-07 17:21:58,777 [Worker-2] WARNING [Worker-2] DLQ 4b2f624f
+2026-04-07 17:21:58,798 [Worker-2] INFO [Worker-2] Retry 503e5515 (#1)
+2026-04-07 17:21:58,798 [Worker-1] INFO [Worker-1] Retry 503e5515 (#2)
+2026-04-07 17:21:58,799 [Worker-2] WARNING [Worker-2] DLQ 503e5515
+2026-04-07 17:21:58,865 [Prod-1] INFO [Prod-1] Burst 1/5 terminé (30 msg)
+2026-04-07 17:21:58,875 [Prod-3] INFO [Prod-3] Burst 1/5 terminé (30 msg)
+2026-04-07 17:21:58,882 [Prod-2] INFO [Prod-2] Burst 1/5 terminé (30 msg)
+2026-04-07 17:21:59,366 [Worker-1] INFO [Worker-1] Retry 7c636115 (#1)
+2026-04-07 17:21:59,366 [Worker-2] INFO [Worker-2] Retry 7c636115 (#2)
+2026-04-07 17:21:59,366 [Worker-1] WARNING [Worker-1] DLQ 7c636115
+2026-04-07 17:21:59,386 [Worker-1] INFO [Worker-1] Retry 75572c15 (#1)
+2026-04-07 17:21:59,386 [Worker-2] INFO [Worker-2] Retry 75572c15 (#2)
+2026-04-07 17:21:59,386 [Worker-1] WARNING [Worker-1] DLQ 75572c15
+2026-04-07 17:21:59,414 [Worker-2] INFO [Worker-2] Retry c5f5d287 (#1)
+2026-04-07 17:21:59,414 [Worker-1] INFO [Worker-1] Retry c5f5d287 (#2)
+2026-04-07 17:21:59,414 [Worker-2] WARNING [Worker-2] DLQ c5f5d287
+2026-04-07 17:21:59,418 [Worker-1] INFO [Worker-1] Retry 266139e1 (#1)
+2026-04-07 17:21:59,418 [Worker-2] INFO [Worker-2] Retry 266139e1 (#2)
+2026-04-07 17:21:59,418 [Worker-1] WARNING [Worker-1] DLQ 266139e1
+2026-04-07 17:21:59,538 [Worker-2] INFO [Worker-2] Retry 4d0f7ea6 (#1)
+2026-04-07 17:21:59,539 [Worker-1] INFO [Worker-1] Retry 4d0f7ea6 (#2)
+2026-04-07 17:21:59,539 [Worker-2] WARNING [Worker-2] DLQ 4d0f7ea6
+2026-04-07 17:21:59,600 [Worker-1] INFO [Worker-1] Retry 07f8d29e (#1)
+2026-04-07 17:21:59,600 [Worker-2] INFO [Worker-2] Retry 07f8d29e (#2)
+2026-04-07 17:21:59,600 [Worker-1] WARNING [Worker-1] DLQ 07f8d29e
+2026-04-07 17:21:59,629 [Worker-2] INFO [Worker-2] Retry 9a418a83 (#1)
+2026-04-07 17:21:59,629 [Worker-1] INFO [Worker-1] Retry 9a418a83 (#2)
+2026-04-07 17:21:59,630 [Worker-2] WARNING [Worker-2] DLQ 9a418a83
+2026-04-07 17:21:59,717 [Worker-2] INFO [Worker-2] Retry 7076da2b (#1)
+2026-04-07 17:21:59,717 [Worker-2] INFO [Worker-2] Retry 7076da2b (#2)
+2026-04-07 17:21:59,720 [Worker-2] WARNING [Worker-2] DLQ 7076da2b
+2026-04-07 17:21:59,755 [Worker-2] INFO [Worker-2] Retry 6b1cb7f0 (#1)
+2026-04-07 17:21:59,755 [Worker-1] INFO [Worker-1] Retry 6b1cb7f0 (#2)
+2026-04-07 17:21:59,755 [Worker-2] WARNING [Worker-2] DLQ 6b1cb7f0
+2026-04-07 17:21:59,774 [Prod-3] INFO [Prod-3] Burst 2/5 terminé (60 msg)
+2026-04-07 17:21:59,775 [Prod-2] INFO [Prod-2] Burst 2/5 terminé (60 msg)
+2026-04-07 17:21:59,786 [Prod-1] INFO [Prod-1] Burst 2/5 terminé (60 msg)
+2026-04-07 17:22:00,343 [Worker-2] INFO [Worker-2] Retry 36655b29 (#1)
+2026-04-07 17:22:00,343 [Worker-1] INFO [Worker-1] Retry 36655b29 (#2)
+2026-04-07 17:22:00,343 [Worker-2] WARNING [Worker-2] DLQ 36655b29
+2026-04-07 17:22:00,347 [Worker-2] INFO [Worker-2] Retry 3d7323e8 (#1)
+2026-04-07 17:22:00,347 [Worker-1] INFO [Worker-1] Retry 3d7323e8 (#2)
+2026-04-07 17:22:00,347 [Worker-2] WARNING [Worker-2] DLQ 3d7323e8
+2026-04-07 17:22:00,382 [Worker-1] INFO [Worker-1] Retry c7f928e9 (#1)
+2026-04-07 17:22:00,382 [Worker-2] INFO [Worker-2] Retry c7f928e9 (#2)
+2026-04-07 17:22:00,382 [Worker-1] WARNING [Worker-1] DLQ c7f928e9
+2026-04-07 17:22:00,384 [Worker-2] INFO [Worker-2] Retry 2b878c3e (#1)
+2026-04-07 17:22:00,384 [Worker-1] INFO [Worker-1] Retry 2b878c3e (#2)
+2026-04-07 17:22:00,384 [Worker-2] WARNING [Worker-2] DLQ 2b878c3e
+2026-04-07 17:22:00,397 [Worker-1] INFO [Worker-1] Retry d1f30146 (#1)
+2026-04-07 17:22:00,397 [Worker-2] INFO [Worker-2] Retry d1f30146 (#2)
+2026-04-07 17:22:00,397 [Worker-1] WARNING [Worker-1] DLQ d1f30146
+2026-04-07 17:22:00,413 [Worker-1] INFO [Worker-1] Retry 02dd96aa (#1)
+2026-04-07 17:22:00,413 [Worker-2] INFO [Worker-2] Retry 02dd96aa (#2)
+2026-04-07 17:22:00,413 [Worker-1] WARNING [Worker-1] DLQ 02dd96aa
+2026-04-07 17:22:00,481 [Worker-1] INFO [Worker-1] Retry 3f01c1e2 (#1)
+2026-04-07 17:22:00,481 [Worker-2] INFO [Worker-2] Retry 3f01c1e2 (#2)
+2026-04-07 17:22:00,481 [Worker-1] WARNING [Worker-1] DLQ 3f01c1e2
+2026-04-07 17:22:00,642 [Prod-3] INFO [Prod-3] Burst 3/5 terminé (90 msg)
+2026-04-07 17:22:00,658 [Prod-1] INFO [Prod-1] Burst 3/5 terminé (90 msg)
+2026-04-07 17:22:00,698 [Prod-2] INFO [Prod-2] Burst 3/5 terminé (90 msg)
+2026-04-07 17:22:01,272 [Worker-1] INFO [Worker-1] Retry a74144a9 (#1)
+2026-04-07 17:22:01,272 [Worker-2] INFO [Worker-2] Retry a74144a9 (#2)
+2026-04-07 17:22:01,272 [Worker-1] WARNING [Worker-1] DLQ a74144a9
+2026-04-07 17:22:01,414 [Worker-1] INFO [Worker-1] Retry c98f6f74 (#1)
+2026-04-07 17:22:01,414 [Worker-2] INFO [Worker-2] Retry c98f6f74 (#2)
+2026-04-07 17:22:01,414 [Worker-1] WARNING [Worker-1] DLQ c98f6f74
+2026-04-07 17:22:01,430 [Worker-1] INFO [Worker-1] Retry 906d81d0 (#1)
+2026-04-07 17:22:01,430 [Worker-2] INFO [Worker-2] Retry 906d81d0 (#2)
+2026-04-07 17:22:01,430 [Worker-1] WARNING [Worker-1] DLQ 906d81d0
+2026-04-07 17:22:01,470 [Worker-2] INFO [Worker-2] Retry ea2f8fad (#1)
+2026-04-07 17:22:01,470 [Worker-1] INFO [Worker-1] Retry ea2f8fad (#2)
+2026-04-07 17:22:01,470 [Worker-2] WARNING [Worker-2] DLQ ea2f8fad
+2026-04-07 17:22:01,562 [Prod-3] INFO [Prod-3] Burst 4/5 terminé (120 msg)
+2026-04-07 17:22:01,571 [Worker-1] INFO [Worker-1] Retry 937d15d6 (#1)
+2026-04-07 17:22:01,571 [Worker-2] INFO [Worker-2] Retry 937d15d6 (#2)
+2026-04-07 17:22:01,572 [Worker-1] WARNING [Worker-1] DLQ 937d15d6
+2026-04-07 17:22:01,590 [Prod-1] INFO [Prod-1] Burst 4/5 terminé (120 msg)
+2026-04-07 17:22:01,633 [Prod-2] INFO [Prod-2] Burst 4/5 terminé (120 msg)
+2026-04-07 17:22:02,110 [Worker-1] INFO [Worker-1] Retry 7009639a (#1)
+2026-04-07 17:22:02,110 [Worker-2] INFO [Worker-2] Retry 7009639a (#2)
+2026-04-07 17:22:02,110 [Worker-1] WARNING [Worker-1] DLQ 7009639a
+2026-04-07 17:22:02,200 [Worker-2] INFO [Worker-2] Retry 00d61773 (#1)
+2026-04-07 17:22:02,200 [Worker-1] INFO [Worker-1] Retry 00d61773 (#2)
+2026-04-07 17:22:02,200 [Worker-2] WARNING [Worker-2] DLQ 00d61773
+2026-04-07 17:22:02,219 [Worker-1] INFO [Worker-1] Retry 6c125b90 (#1)
+2026-04-07 17:22:02,219 [Worker-2] INFO [Worker-2] Retry 6c125b90 (#2)
+2026-04-07 17:22:02,219 [Worker-1] WARNING [Worker-1] DLQ 6c125b90
+2026-04-07 17:22:02,259 [Worker-1] INFO [Worker-1] Retry 73d2cc0e (#1)
+2026-04-07 17:22:02,259 [Worker-2] INFO [Worker-2] Retry 73d2cc0e (#2)
+2026-04-07 17:22:02,259 [Worker-1] WARNING [Worker-1] DLQ 73d2cc0e
+2026-04-07 17:22:02,262 [Worker-2] INFO [Worker-2] Retry 0ca4623e (#1)
+2026-04-07 17:22:02,262 [Worker-1] INFO [Worker-1] Retry 0ca4623e (#2)
+2026-04-07 17:22:02,262 [Worker-2] WARNING [Worker-2] DLQ 0ca4623e
+2026-04-07 17:22:02,276 [Worker-1] INFO [Worker-1] Retry 76ff7e9f (#1)
+2026-04-07 17:22:02,276 [Worker-2] INFO [Worker-2] Retry 76ff7e9f (#2)
+2026-04-07 17:22:02,276 [Worker-1] WARNING [Worker-1] DLQ 76ff7e9f
+2026-04-07 17:22:02,309 [Worker-1] INFO [Worker-1] Retry d3945278 (#1)
+2026-04-07 17:22:02,309 [Worker-2] INFO [Worker-2] Retry d3945278 (#2)
+2026-04-07 17:22:02,309 [Worker-1] WARNING [Worker-1] DLQ d3945278
+2026-04-07 17:22:02,360 [Worker-2] INFO [Worker-2] Retry d3b78ee1 (#1)
+2026-04-07 17:22:02,360 [Worker-1] INFO [Worker-1] Retry d3b78ee1 (#2)
+2026-04-07 17:22:02,360 [Worker-2] WARNING [Worker-2] DLQ d3b78ee1
+2026-04-07 17:22:02,387 [Worker-1] INFO [Worker-1] Retry a7794afc (#1)
+2026-04-07 17:22:02,387 [Worker-2] INFO [Worker-2] Retry a7794afc (#2)
+2026-04-07 17:22:02,387 [Worker-1] WARNING [Worker-1] DLQ a7794afc
+2026-04-07 17:22:02,441 [Prod-3] INFO [Prod-3] Burst 5/5 terminé (150 msg)
+2026-04-07 17:22:02,441 [Worker-1] INFO [Worker-1] Retry 026540b0 (#1)
+2026-04-07 17:22:02,441 [Worker-2] INFO [Worker-2] Retry 026540b0 (#2)
+2026-04-07 17:22:02,441 [Worker-1] WARNING [Worker-1] DLQ 026540b0
+2026-04-07 17:22:02,486 [Prod-2] INFO [Prod-2] Burst 5/5 terminé (150 msg)
+2026-04-07 17:22:02,491 [Prod-1] INFO [Prod-1] Burst 5/5 terminé (150 msg)
+2026-04-07 17:22:02,942 [Prod-3] INFO [Prod-3] Terminé : 150 messages produits
+2026-04-07 17:22:02,987 [Prod-2] INFO [Prod-2] Terminé : 150 messages produits
+2026-04-07 17:22:02,992 [Prod-1] INFO [Prod-1] Terminé : 150 messages produits
+2026-04-07 17:22:02,992 [MainThread] INFO Tous les producteurs ont terminé.
+2026-04-07 17:22:02,992 [MainThread] INFO Queue vidée.
+2026-04-07 17:22:04,483 [MainThread] INFO === RÉSULTAT FINAL ===
+2026-04-07 17:22:04,483 [MainThread] INFO Messages traités avec succès : 408
+2026-04-07 17:22:04,483 [MainThread] INFO Messages échoués (DLQ)       : 42
+2026-04-07 17:22:04,483 [MainThread] INFO Retries effectués             : 84
+2026-04-07 17:22:04,483 [MainThread] INFO Débit moyen                   : 67.9 msg/s
+2026-04-07 17:22:04,483 [MainThread] INFO Latence moyenne               : 0.0 ms
+2026-04-07 17:22:04,483 [MainThread] INFO Dead-letters sauvegardés : 42
+2026-04-07 17:22:04,483 [MainThread] INFO Agrégation par capteur : {
+  "sensor-13": {
+    "count": 49,
+    "mean": 324.53,
+    "min": -17.96,
+    "max": 1867.53
+  },
+  "sensor-22": {
+    "count": 55,
+    "mean": 330.07,
+    "min": -18.33,
+    "max": 1928.32
+  },
+  "sensor-33": {
+    "count": 51,
+    "mean": 465.58,
+    "min": -11.03,
+    "max": 1997.15
+  },
+  "sensor-12": {
+    "count": 41,
+    "mean": 373.05,
+    "min": -8.86,
+    "max": 1988.76
+  },
+  "sensor-32": {
+    "count": 47,
+    "mean": 313.78,
+    "min": -16.94,
+    "max": 1836.92
+  },
+  "sensor-31": {
+    "count": 42,
+    "mean": 435.77,
+    "min": -17.26,
+    "max": 1773.17
+  },
+  "sensor-23": {
+    "count": 34,
+    "mean": 437.69,
+    "min": -13.29,
+    "max": 1984.3
+  },
+  "sensor-21": {
+    "count": 47,
+    "mean": 428.11,
+    "min": -15.03,
+    "max": 1997.85
+  },
+  "sensor-11": {
+    "count": 42,
+    "mean": 429.2,
+    "min": 2.59,
+    "max": 1732.3
+  }
+}
+2026-04-07 17:22:04,483 [MainThread] INFO Toutes les assertions passent.

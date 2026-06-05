@@ -1,0 +1,3 @@
+{"event_type": "order_created", "order_id": "ORD-2026-0005", "city": "Marrakech", "zone": "Gu\u00e9liz", "courier_id": "CRR-19", "amount": 175.0, "items_count": 1, "event_time": 1778597863.6077185}
+{"event_type": "order_created", "order_id": "ORD-20260512-0010", "city": "Marrakech", "courier_id": "CRR-19", "zone": "Gu\u00e9liz", "amount": 175.0, "items_count": 1, "event_time": 1778601360.1020892, "written_at": "2026-05-12 16:56:00.106388"}
+{"event_type": "order_created", "order_id": "ORD-20260512-0010", "city": "Marrakech", "courier_id": "CRR-19", "zone": "Gu\u00e9liz", "amount": 175.0, "items_count": 1, "event_time": 1778601360.1020892, "written_at": "2026-05-12 16:56:00.106388"}

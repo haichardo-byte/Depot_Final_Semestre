@@ -1,0 +1,8 @@
+{"event_type": "order_created", "order_id": "ORD-2026-0001", "city": "Fes", "courier_id": "CRR-07", "event_time": 1778597680.0376372}
+{"event_type": "order_created", "order_id": "ORD-2026-0004", "city": "Fes", "courier_id": "CRR-07", "event_time": 1778597681.5516248}
+{"event_type": "order_created", "order_id": "ORD-2026-0001", "city": "Fes", "zone": "Saiss", "courier_id": "CRR-07", "amount": 245.0, "items_count": 2, "event_time": 1778597861.6037107}
+{"event_type": "order_created", "order_id": "ORD-2026-0004", "city": "Fes", "zone": "Narjiss", "courier_id": "CRR-07", "amount": 550.0, "items_count": 3, "event_time": 1778597863.1068807}
+{"event_type": "order_created", "order_id": "ORD-20260512-0002", "city": "Fes", "courier_id": "CRR-07", "zone": "Saiss", "amount": 245.0, "items_count": 2, "event_time": 1778601358.0871525, "written_at": "2026-05-12 16:55:59.089957"}
+{"event_type": "order_created", "order_id": "ORD-20260512-0002", "city": "Fes", "courier_id": "CRR-07", "zone": "Saiss", "amount": 245.0, "items_count": 2, "event_time": 1778601358.0871525, "written_at": "2026-05-12 16:55:59.098855"}
+{"event_type": "order_created", "order_id": "ORD-20260512-0008", "city": "Fes", "courier_id": "CRR-07", "zone": "Narjiss", "amount": 550.0, "items_count": 3, "event_time": 1778601359.5999796, "written_at": "2026-05-12 16:56:00.106388"}
+{"event_type": "order_created", "order_id": "ORD-20260512-0008", "city": "Fes", "courier_id": "CRR-07", "zone": "Narjiss", "amount": 550.0, "items_count": 3, "event_time": 1778601359.5999796, "written_at": "2026-05-12 16:56:00.106388"}
